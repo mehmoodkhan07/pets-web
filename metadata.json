@@ -1,0 +1,6 @@
+{
+  "name": "AseelBazaar — Poultry & Birds Marketplace",
+  "description": "Full-stack bilingual marketplace for chickens, roosters, parrots, pigeons, and birds with AI voice search, seller verification, and accessible Urdu & English UX.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

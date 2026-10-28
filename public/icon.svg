@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="128" fill="#1b4332"/>
+  <circle cx="256" cy="256" r="190" fill="#2d6a4f" opacity="0.4"/>
+  <!-- Rooster Head & Crest Silhouette with Amber Crown -->
+  <path d="M220 130 C205 110, 195 95, 230 85 C240 100, 245 110, 255 105 C265 95, 280 90, 285 108 C295 115, 310 115, 315 130 C320 145, 305 155, 300 170 C330 185, 360 215, 360 260 C360 320, 315 370, 256 370 C197 370, 150 320, 150 260 C150 210, 185 170, 220 130 Z" fill="#d97706"/>
+  <!-- Feather detailing -->
+  <path d="M256 160 C290 190, 310 240, 290 290 C270 340, 210 330, 200 360 C230 380, 290 380, 320 340 C345 305, 345 245, 310 200 Z" fill="#b45309"/>
+  <!-- Beak -->
+  <polygon points="340,225 385,240 340,255" fill="#f59e0b"/>
+  <!-- Eye -->
+  <circle cx="295" cy="210" r="12" fill="#ffffff"/>
+  <circle cx="298" cy="210" r="6" fill="#1b4332"/>
+  <!-- Wattle -->
+  <path d="M320 260 C335 275, 335 305, 315 315 C305 320, 300 300, 305 285 Z" fill="#dc2626"/>
+  <!-- Bird wing arc -->
+  <path d="M170 280 Q220 220 300 240 Q250 310 190 320 Z" fill="#fdfbf7" opacity="0.9"/>
+  <text x="256" y="440" font-family="sans-serif" font-weight="bold" font-size="34" fill="#fdfbf7" text-anchor="middle" letter-spacing="2">ASEEL BAZAAR</text>
+</svg>
